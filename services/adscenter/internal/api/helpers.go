@@ -3,7 +3,7 @@ package api
 import (
 	"database/sql"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/database"
+	"github.com/linming7277/AdsPilot/pkg/database"
 )
 
 // openDB opens a database connection with schema isolation support

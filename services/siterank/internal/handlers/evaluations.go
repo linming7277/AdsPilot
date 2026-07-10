@@ -7,10 +7,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/supabaseauth"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/evaluation"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/events"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/metrics"
+	"github.com/linming7277/AdsPilot/pkg/supabaseauth"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/evaluation"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/events"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/metrics"
 	"github.com/go-chi/chi/v5"
 )
 

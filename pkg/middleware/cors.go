@@ -3,6 +3,7 @@ package middleware
 import (
 	"fmt"
 	"net/http"
+	"os"
 	"strings"
 )
 
@@ -16,16 +17,21 @@ type CORSConfig struct {
 	MaxAge           int
 }
 
-// DefaultCORSConfig returns a default CORS configuration for Google-Monetize
-// Updated: 2025-10-13 - Trigger rebuild for console and offer services
+// DefaultCORSConfig returns a local-first CORS configuration for AdsPilot.
+// Set CORS_ALLOWED_ORIGINS to a comma-separated list when exposing a service.
 func DefaultCORSConfig() CORSConfig {
+	origins := []string{"http://localhost:3000", "http://localhost:3001"}
+	if configured := strings.TrimSpace(os.Getenv("CORS_ALLOWED_ORIGINS")); configured != "" {
+		origins = nil
+		for _, origin := range strings.Split(configured, ",") {
+			if origin = strings.TrimSpace(origin); origin != "" {
+				origins = append(origins, origin)
+			}
+		}
+	}
+
 	return CORSConfig{
-		AllowedOrigins: []string{
-			"https://www.urlchecker.dev", // Preview environment
-			"https://www.autoads.dev",    // Production environment
-			"http://localhost:3000",      // Local development
-			"http://localhost:3001",      // Local development (alternative port)
-		},
+		AllowedOrigins: origins,
 		AllowedMethods: []string{
 			http.MethodGet,
 			http.MethodPost,
@@ -40,7 +46,6 @@ func DefaultCORSConfig() CORSConfig {
 			"X-Requested-With",
 			"Accept",
 			"Origin",
-			"X-Supabase-Access-Token",
 		},
 		ExposedHeaders: []string{
 			"X-RateLimit-Limit",
@@ -100,7 +105,7 @@ func CORS(config CORSConfig) func(http.Handler) http.Handler {
 	}
 }
 
-// CORSWithDefaults returns a CORS middleware with default Google-Monetize configuration
+// CORSWithDefaults returns a CORS middleware with default AdsPilot configuration
 func CORSWithDefaults() func(http.Handler) http.Handler {
 	return CORS(DefaultCORSConfig())
 }

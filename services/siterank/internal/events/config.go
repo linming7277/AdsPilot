@@ -1,4 +1,4 @@
-// github.com/ScientificInternet/Google-Monetize/services/siterank/internal/events/config.go
+// github.com/linming7277/AdsPilot/services/siterank/internal/events/config.go
 package events
 
 import "os"

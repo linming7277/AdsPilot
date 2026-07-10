@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"strings"
 
-	apperr "github.com/ScientificInternet/Google-Monetize/pkg/errors"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
+	apperr "github.com/linming7277/AdsPilot/pkg/errors"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
 )
 
 // ExecutorHandler handles bulk action execution lifecycle endpoints

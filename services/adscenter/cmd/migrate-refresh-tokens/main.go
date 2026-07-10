@@ -10,7 +10,7 @@ import (
 	"os"
 	"strings"
 
-	tokencrypto "github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/crypto"
+	tokencrypto "github.com/linming7277/AdsPilot/services/adscenter/internal/crypto"
 	_ "github.com/lib/pq"
 )
 

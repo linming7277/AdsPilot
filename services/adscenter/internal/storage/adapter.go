@@ -7,9 +7,9 @@ import (
 	"log"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/database"
-	"github.com/ScientificInternet/Google-Monetize/pkg/dbadmin"
-	adsconfig "github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/config"
+	"github.com/linming7277/AdsPilot/pkg/database"
+	"github.com/linming7277/AdsPilot/pkg/dbadmin"
+	adsconfig "github.com/linming7277/AdsPilot/services/adscenter/internal/config"
 )
 
 // AdsCenterAdapter 为adscenter服务提供数据库适配器

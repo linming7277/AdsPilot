@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	pcache "github.com/ScientificInternet/Google-Monetize/pkg/cache"
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/secrets"
+	pcache "github.com/linming7277/AdsPilot/pkg/cache"
+	sharedconfig "github.com/linming7277/AdsPilot/pkg/config"
 )
 
 type AdsCreds struct {
@@ -36,7 +36,7 @@ func LoadAdsCreds(ctx context.Context) (*AdsCreds, error) {
 			return v, nil
 		}
 		if sn := strings.TrimSpace(os.Getenv(secretNameKey)); sn != "" {
-			return secrets.Get(ctx, sn)
+			return sharedconfig.Secret(ctx, sn)
 		}
 		return "", nil
 	}

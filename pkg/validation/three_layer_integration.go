@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/database"
-	"github.com/ScientificInternet/Google-Monetize/pkg/supabaseauth"
+	"github.com/linming7277/AdsPilot/pkg/database"
+	"github.com/linming7277/AdsPilot/pkg/supabaseauth"
 )
 
 // ThreeLayerIntegration 三层验证集成工具

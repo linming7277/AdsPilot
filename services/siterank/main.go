@@ -13,18 +13,18 @@ import (
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 	"github.com/redis/go-redis/v9"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/logger"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
-	"github.com/ScientificInternet/Google-Monetize/pkg/serviceclient"
-	"github.com/ScientificInternet/Google-Monetize/pkg/telemetry"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/aievaluator"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/browserexec"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/db"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/evaluation"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/events"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/handlers"
-	_ "github.com/ScientificInternet/Google-Monetize/services/siterank/internal/metrics" // 注册Prometheus metrics
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/similarweb"
+	"github.com/linming7277/AdsPilot/pkg/logger"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
+	"github.com/linming7277/AdsPilot/pkg/serviceclient"
+	"github.com/linming7277/AdsPilot/pkg/telemetry"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/aievaluator"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/browserexec"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/db"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/evaluation"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/events"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/handlers"
+	_ "github.com/linming7277/AdsPilot/services/siterank/internal/metrics" // 注册Prometheus metrics
+	"github.com/linming7277/AdsPilot/services/siterank/internal/similarweb"
 )
 
 var (
@@ -71,9 +71,7 @@ func main() {
 		stdlog.Println("SITERANK_SKIP_MIGRATIONS=1 -> skipping DB migrations at startup")
 	} else {
 		stdlog.Println("Database schema managed by db-admin service - no local DDL execution")
-		stdlog.Println("If tables are missing, run: dbctl ddl apply siterank 001 --env=preview")
-		stdlog.Println("Then run: dbctl ddl apply siterank 002 --env=preview")
-		stdlog.Println("Finally run: dbctl ddl apply siterank 003 --env=preview")
+		stdlog.Println("If tables are missing, apply the siterank migrations before starting this service")
 	}
 
 	// Initialize the Pub/Sub publisher.

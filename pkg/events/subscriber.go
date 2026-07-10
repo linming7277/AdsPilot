@@ -10,7 +10,7 @@ import (
 	"time"
 
 	"cloud.google.com/go/pubsub"
-	"github.com/ScientificInternet/Google-Monetize/pkg/idempotency"
+	"github.com/linming7277/AdsPilot/pkg/idempotency"
 )
 
 // HandlerFunc processes a single event envelope.

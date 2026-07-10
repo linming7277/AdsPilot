@@ -1,4 +1,4 @@
-// Package cache provides Redis client integration for Google-Monetize
+// Package cache provides Redis client integration for AdsPilot
 package cache
 
 import (

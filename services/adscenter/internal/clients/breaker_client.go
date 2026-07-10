@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/circuitbreaker"
-	httpx "github.com/ScientificInternet/Google-Monetize/pkg/http"
+	"github.com/linming7277/AdsPilot/pkg/circuitbreaker"
+	httpx "github.com/linming7277/AdsPilot/pkg/http"
 )
 
 // BreakerClient wraps an HTTP client with circuit breaker protection and monitoring

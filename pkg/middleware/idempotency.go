@@ -1,7 +1,7 @@
 package middleware
 
 import (
-	"github.com/ScientificInternet/Google-Monetize/pkg/idempotency"
+	"github.com/linming7277/AdsPilot/pkg/idempotency"
 	"net/http"
 )
 

@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/database"
-	"github.com/ScientificInternet/Google-Monetize/pkg/supabaseauth"
+	"github.com/linming7277/AdsPilot/pkg/database"
+	"github.com/linming7277/AdsPilot/pkg/supabaseauth"
 )
 
 // ValidationResults 验证结果

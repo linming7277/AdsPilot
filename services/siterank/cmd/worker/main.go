@@ -10,11 +10,11 @@ import (
 
 	_ "github.com/lib/pq"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/dbadmin"
-	"github.com/ScientificInternet/Google-Monetize/pkg/dburl"
-	"github.com/ScientificInternet/Google-Monetize/pkg/logger"
-	"github.com/ScientificInternet/Google-Monetize/pkg/telemetry"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/events"
+	"github.com/linming7277/AdsPilot/pkg/dbadmin"
+	"github.com/linming7277/AdsPilot/pkg/dburl"
+	"github.com/linming7277/AdsPilot/pkg/logger"
+	"github.com/linming7277/AdsPilot/pkg/telemetry"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/events"
 )
 
 var (

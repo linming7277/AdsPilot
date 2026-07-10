@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/serviceclient"
+	"github.com/linming7277/AdsPilot/pkg/serviceclient"
 )
 
 // Client wraps browser-exec service API using serviceclient

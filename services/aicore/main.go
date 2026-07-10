@@ -11,12 +11,12 @@ import (
 
 	"github.com/go-chi/chi/v5"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/errorreporting"
-	apperr "github.com/ScientificInternet/Google-Monetize/pkg/errors"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
-	"github.com/ScientificInternet/Google-Monetize/pkg/telemetry"
+	"github.com/linming7277/AdsPilot/pkg/errorreporting"
+	apperr "github.com/linming7277/AdsPilot/pkg/errors"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
+	"github.com/linming7277/AdsPilot/pkg/telemetry"
 
-	"github.com/ScientificInternet/Google-Monetize/services/aicore/internal/provider"
+	"github.com/linming7277/AdsPilot/services/aicore/internal/provider"
 )
 
 var router *provider.Router

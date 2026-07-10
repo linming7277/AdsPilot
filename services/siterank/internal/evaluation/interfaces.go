@@ -3,10 +3,10 @@ package evaluation
 import (
 	"context"
 
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/aievaluator"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/brandextract"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/browserexec"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/similarweb"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/aievaluator"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/brandextract"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/browserexec"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/similarweb"
 )
 
 // BrowserExecClient defines the interface for browser-exec operations

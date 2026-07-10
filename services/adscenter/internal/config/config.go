@@ -7,7 +7,7 @@ import (
 
 	secretmanager "cloud.google.com/go/secretmanager/apiv1"
 	"cloud.google.com/go/secretmanager/apiv1/secretmanagerpb"
-	"github.com/ScientificInternet/Google-Monetize/pkg/dburl"
+	"github.com/linming7277/AdsPilot/pkg/dburl"
 )
 
 type Config struct {

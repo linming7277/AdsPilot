@@ -5,8 +5,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/errors"
-	"github.com/ScientificInternet/Google-Monetize/pkg/supabaseauth"
+	"github.com/linming7277/AdsPilot/pkg/errors"
+	"github.com/linming7277/AdsPilot/pkg/supabaseauth"
 )
 
 // AdminOnly ensures the requester is an admin based on allowlists.

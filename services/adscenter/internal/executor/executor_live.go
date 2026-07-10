@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	httpx "github.com/ScientificInternet/Google-Monetize/pkg/http"
+	httpx "github.com/linming7277/AdsPilot/pkg/http"
 	"golang.org/x/oauth2"
 	"golang.org/x/oauth2/google"
 )

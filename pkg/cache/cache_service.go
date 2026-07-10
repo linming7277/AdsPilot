@@ -1,4 +1,4 @@
-// Package cache provides unified caching service for Google-Monetize
+// Package cache provides unified caching service for AdsPilot
 package cache
 
 import (

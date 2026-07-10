@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/similarweb"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/similarweb"
 	"github.com/go-chi/chi/v5"
 )
 

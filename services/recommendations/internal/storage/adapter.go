@@ -8,7 +8,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/database"
+	"github.com/linming7277/AdsPilot/pkg/database"
 )
 
 // DualDatabaseAdapter 支持主从数据库的适配器

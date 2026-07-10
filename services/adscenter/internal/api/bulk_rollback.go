@@ -9,12 +9,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/apierrors"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
-	adscfg "github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/config"
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/executor"
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/ratelimit"
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/storage"
+	"github.com/linming7277/AdsPilot/pkg/apierrors"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
+	adscfg "github.com/linming7277/AdsPilot/services/adscenter/internal/config"
+	"github.com/linming7277/AdsPilot/services/adscenter/internal/executor"
+	"github.com/linming7277/AdsPilot/services/adscenter/internal/ratelimit"
+	"github.com/linming7277/AdsPilot/services/adscenter/internal/storage"
 )
 
 // BulkRollbackHandler handles bulk operation rollback

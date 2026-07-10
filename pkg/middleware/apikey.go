@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	pcache "github.com/ScientificInternet/Google-Monetize/pkg/cache"
-	httpx "github.com/ScientificInternet/Google-Monetize/pkg/http"
+	pcache "github.com/linming7277/AdsPilot/pkg/cache"
+	httpx "github.com/linming7277/AdsPilot/pkg/http"
 )
 
 type APIKeyOptions struct {

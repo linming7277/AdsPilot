@@ -9,12 +9,12 @@ import (
 	"os"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/errors"
-	"github.com/ScientificInternet/Google-Monetize/pkg/logger"
-	"github.com/ScientificInternet/Google-Monetize/pkg/metrics"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
-	adsconfig "github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/config"
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/storage"
+	"github.com/linming7277/AdsPilot/pkg/errors"
+	"github.com/linming7277/AdsPilot/pkg/logger"
+	"github.com/linming7277/AdsPilot/pkg/metrics"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
+	adsconfig "github.com/linming7277/AdsPilot/services/adscenter/internal/config"
+	"github.com/linming7277/AdsPilot/services/adscenter/internal/storage"
 	"github.com/go-redis/redis/v8"
 	_ "github.com/lib/pq"
 )

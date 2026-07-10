@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/browserexec"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/browserexec"
 )
 
 // Client is a client for SimilarWeb API
@@ -201,7 +201,7 @@ func (c *Client) fetchDirectly(ctx context.Context, domain string, maxRetries in
 
 		// Set headers
 		req.Header.Set("Accept", "application/json")
-		req.Header.Set("User-Agent", "Google-Monetize-Siterank/1.0")
+		req.Header.Set("User-Agent", "AdsPilot-Siterank/1.0")
 
 		// Execute request
 		resp, err := c.httpClient.Do(req)

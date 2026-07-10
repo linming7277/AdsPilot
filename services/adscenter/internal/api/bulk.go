@@ -13,11 +13,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/apierrors"
-	pcache "github.com/ScientificInternet/Google-Monetize/pkg/cache"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
-	api "github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/oapi"
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/ratelimit"
+	"github.com/linming7277/AdsPilot/pkg/apierrors"
+	pcache "github.com/linming7277/AdsPilot/pkg/cache"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
+	api "github.com/linming7277/AdsPilot/services/adscenter/internal/oapi"
+	"github.com/linming7277/AdsPilot/services/adscenter/internal/ratelimit"
 	"github.com/lib/pq"
 	"github.com/prometheus/client_golang/prometheus"
 )

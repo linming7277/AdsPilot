@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/aievaluator"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/metrics"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/aievaluator"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/metrics"
 )
 
 // ExecuteAIEvaluation performs AI evaluation (2 tokens)

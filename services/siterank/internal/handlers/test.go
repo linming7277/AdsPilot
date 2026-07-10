@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/logger"
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/evaluation"
+	"github.com/linming7277/AdsPilot/pkg/logger"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/evaluation"
 	"github.com/go-chi/chi/v5"
 	"github.com/google/uuid"
 )
