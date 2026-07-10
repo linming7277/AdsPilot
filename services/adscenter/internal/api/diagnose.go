@@ -10,15 +10,15 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/apierrors"
-	pcache "github.com/ScientificInternet/Google-Monetize/pkg/cache"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
-	rlredis "github.com/ScientificInternet/Google-Monetize/pkg/ratelimitredis"
-	adsstub "github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/ads"
-	adscfg "github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/config"
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/oapi"
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/ratelimit"
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/storage"
+	"github.com/linming7277/AdsPilot/pkg/apierrors"
+	pcache "github.com/linming7277/AdsPilot/pkg/cache"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
+	rlredis "github.com/linming7277/AdsPilot/pkg/ratelimitredis"
+	adsstub "github.com/linming7277/AdsPilot/services/adscenter/internal/ads"
+	adscfg "github.com/linming7277/AdsPilot/services/adscenter/internal/config"
+	"github.com/linming7277/AdsPilot/services/adscenter/internal/oapi"
+	"github.com/linming7277/AdsPilot/services/adscenter/internal/ratelimit"
+	"github.com/linming7277/AdsPilot/services/adscenter/internal/storage"
 )
 
 // DiagnoseHandler handles diagnostic endpoints for Google Ads accounts

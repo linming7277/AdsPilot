@@ -1,5 +1,5 @@
 -- ========================================
--- Google-Monetize 数据库迁移: Adscenter Schema
+-- AdsPilot 数据库迁移: Adscenter Schema
 -- Layer 3: 业务域层 - 广告中心管理
 -- 迁移ID: 002
 -- 版本: v2.0 (优化版)

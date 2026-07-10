@@ -4,8 +4,8 @@ import (
 	"database/sql"
 	"net/http"
 
-	pcache "github.com/ScientificInternet/Google-Monetize/pkg/cache"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
+	pcache "github.com/linming7277/AdsPilot/pkg/cache"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
 	"github.com/go-chi/chi/v5"
 )
 

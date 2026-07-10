@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/apierrors"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
+	"github.com/linming7277/AdsPilot/pkg/apierrors"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
 )
 
 // KeywordsHandler handles keyword expansion operations

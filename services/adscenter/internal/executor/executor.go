@@ -5,7 +5,7 @@ package executor
 import (
 	"context"
 	"errors"
-	httpx "github.com/ScientificInternet/Google-Monetize/pkg/http"
+	httpx "github.com/linming7277/AdsPilot/pkg/http"
 	"net/http"
 	"strings"
 	"time"

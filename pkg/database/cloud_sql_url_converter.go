@@ -140,7 +140,7 @@ func (c *CloudSQLURLConverter) CreateDatabaseURLEnvironmentScript(projectID, reg
 
 	return fmt.Sprintf(`#!/bin/bash
 # Cloud SQL Database URL Fix Script
-# Generated for Google-Monetize Cloud SQL migration
+# Generated for AdsPilot Cloud SQL migration
 
 echo "🔧 Updating DATABASE_URL to Cloud SQL format..."
 

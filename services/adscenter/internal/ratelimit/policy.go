@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	cfgpkg "github.com/ScientificInternet/Google-Monetize/pkg/config"
+	cfgpkg "github.com/linming7277/AdsPilot/pkg/config"
 )
 
 // Policy defines per-plan, per-action rate configs with global defaults.

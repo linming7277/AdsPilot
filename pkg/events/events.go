@@ -8,7 +8,7 @@ import (
 	"time"
 
 	"cloud.google.com/go/pubsub"
-	"github.com/ScientificInternet/Google-Monetize/pkg/idempotency"
+	"github.com/linming7277/AdsPilot/pkg/idempotency"
 )
 
 // Envelope is a minimal, versioned event envelope for cross-service publishing.

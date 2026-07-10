@@ -8,13 +8,13 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/apierrors"
-	pcache "github.com/ScientificInternet/Google-Monetize/pkg/cache"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
-	adsstub "github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/ads"
-	adscfg "github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/config"
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/ratelimit"
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/storage"
+	"github.com/linming7277/AdsPilot/pkg/apierrors"
+	pcache "github.com/linming7277/AdsPilot/pkg/cache"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
+	adsstub "github.com/linming7277/AdsPilot/services/adscenter/internal/ads"
+	adscfg "github.com/linming7277/AdsPilot/services/adscenter/internal/config"
+	"github.com/linming7277/AdsPilot/services/adscenter/internal/ratelimit"
+	"github.com/linming7277/AdsPilot/services/adscenter/internal/storage"
 )
 
 // MCCHandler handles MCC (My Client Center) linking operations

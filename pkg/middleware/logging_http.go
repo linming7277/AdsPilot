@@ -5,8 +5,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/logger"
-	"github.com/ScientificInternet/Google-Monetize/pkg/supabaseauth"
+	"github.com/linming7277/AdsPilot/pkg/logger"
+	"github.com/linming7277/AdsPilot/pkg/supabaseauth"
 )
 
 // LoggingMiddleware writes structured JSON logs for each HTTP request.

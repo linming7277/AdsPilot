@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/crypto"
+	"github.com/linming7277/AdsPilot/services/adscenter/internal/crypto"
 )
 
 // DecryptWithRotation attempts to decrypt a stored token, trying the current and

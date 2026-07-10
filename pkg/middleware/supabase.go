@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/supabaseauth"
+	"github.com/linming7277/AdsPilot/pkg/supabaseauth"
 )
 
 // SupabaseAuth is a middleware that validates Supabase JWT tokens

@@ -7,7 +7,7 @@ import (
 
 	_ "github.com/lib/pq"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/database"
+	"github.com/linming7277/AdsPilot/pkg/database"
 )
 
 func NewDB(dsn string) (*sql.DB, error) {

@@ -1,5 +1,5 @@
 -- ========================================
--- Google-Monetize 数据库回滚: Adscenter Schema
+-- AdsPilot 数据库回滚: Adscenter Schema
 -- 回滚广告中心域 Schema
 -- 迁移ID: 002
 -- 版本: v2.0

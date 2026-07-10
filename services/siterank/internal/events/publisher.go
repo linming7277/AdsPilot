@@ -1,4 +1,4 @@
-// github.com/ScientificInternet/Google-Monetize/services/siterank/internal/events/publisher.go
+// github.com/linming7277/AdsPilot/services/siterank/internal/events/publisher.go
 package events
 
 import (

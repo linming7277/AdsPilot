@@ -1,4 +1,4 @@
-module github.com/ScientificInternet/Google-Monetize/services/recommendations
+module github.com/linming7277/AdsPilot/services/recommendations
 
 go 1.25.1
 
@@ -8,14 +8,14 @@ require (
 	github.com/go-chi/chi/v5 v5.2.3
 	github.com/lib/pq v1.10.9
 	github.com/oapi-codegen/runtime v1.1.2
-	github.com/ScientificInternet/Google-Monetize/pkg/database v0.0.0-00010101000000-000000000000
-	github.com/ScientificInternet/Google-Monetize/pkg/errorreporting v0.0.0-00010101000000-000000000000
-	github.com/ScientificInternet/Google-Monetize/pkg/errors v0.0.0-00010101000000-000000000000
-	github.com/ScientificInternet/Google-Monetize/pkg/events v0.0.0-00010101000000-000000000000
-	github.com/ScientificInternet/Google-Monetize/pkg/http v0.0.0-00010101000000-000000000000
-	github.com/ScientificInternet/Google-Monetize/pkg/middleware v0.0.0-00010101000000-000000000000
-	github.com/ScientificInternet/Google-Monetize/pkg/serviceclient v0.0.0-00010101000000-000000000000
-	github.com/ScientificInternet/Google-Monetize/pkg/telemetry v0.0.0-00010101000000-000000000000
+	github.com/linming7277/AdsPilot/pkg/database v0.0.0-00010101000000-000000000000
+	github.com/linming7277/AdsPilot/pkg/errorreporting v0.0.0-00010101000000-000000000000
+	github.com/linming7277/AdsPilot/pkg/errors v0.0.0-00010101000000-000000000000
+	github.com/linming7277/AdsPilot/pkg/events v0.0.0-00010101000000-000000000000
+	github.com/linming7277/AdsPilot/pkg/http v0.0.0-00010101000000-000000000000
+	github.com/linming7277/AdsPilot/pkg/middleware v0.0.0-00010101000000-000000000000
+	github.com/linming7277/AdsPilot/pkg/serviceclient v0.0.0-00010101000000-000000000000
+	github.com/linming7277/AdsPilot/pkg/telemetry v0.0.0-00010101000000-000000000000
 	google.golang.org/api v0.251.0
 )
 
@@ -64,11 +64,11 @@ require (
 	github.com/redis/go-redis/v9 v9.14.0 // indirect
 	github.com/rs/zerolog v1.34.0 // indirect
 	github.com/sony/gobreaker v1.0.0 // indirect
-	github.com/ScientificInternet/Google-Monetize/pkg/cache v0.0.0-00010101000000-000000000000 // indirect
-	github.com/ScientificInternet/Google-Monetize/pkg/httpclient v0.0.0-00010101000000-000000000000 // indirect
-	github.com/ScientificInternet/Google-Monetize/pkg/idempotency v0.0.0-00010101000000-000000000000 // indirect
-	github.com/ScientificInternet/Google-Monetize/pkg/logger v0.0.0-00010101000000-000000000000 // indirect
-	github.com/ScientificInternet/Google-Monetize/pkg/supabaseauth v0.0.0-00010101000000-000000000000 // indirect
+	github.com/linming7277/AdsPilot/pkg/cache v0.0.0-00010101000000-000000000000 // indirect
+	github.com/linming7277/AdsPilot/pkg/httpclient v0.0.0-00010101000000-000000000000 // indirect
+	github.com/linming7277/AdsPilot/pkg/idempotency v0.0.0-00010101000000-000000000000 // indirect
+	github.com/linming7277/AdsPilot/pkg/logger v0.0.0-00010101000000-000000000000 // indirect
+	github.com/linming7277/AdsPilot/pkg/supabaseauth v0.0.0-00010101000000-000000000000 // indirect
 	github.com/zeebo/xxh3 v1.0.2 // indirect
 	go.opencensus.io v0.24.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.1.0 // indirect
@@ -100,55 +100,55 @@ require (
 	google.golang.org/protobuf v1.36.9 // indirect
 )
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/telemetry => ../../pkg/telemetry
+replace github.com/linming7277/AdsPilot/pkg/telemetry => ../../pkg/telemetry
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/middleware => ../../pkg/middleware
+replace github.com/linming7277/AdsPilot/pkg/middleware => ../../pkg/middleware
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/errors => ../../pkg/errors
+replace github.com/linming7277/AdsPilot/pkg/errors => ../../pkg/errors
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/events => ../../pkg/events
+replace github.com/linming7277/AdsPilot/pkg/events => ../../pkg/events
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/idempotency => ../../pkg/idempotency
+replace github.com/linming7277/AdsPilot/pkg/idempotency => ../../pkg/idempotency
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/cache => ../../pkg/cache
+replace github.com/linming7277/AdsPilot/pkg/cache => ../../pkg/cache
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/http => ../../pkg/http
+replace github.com/linming7277/AdsPilot/pkg/http => ../../pkg/http
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/httpclient => ../../pkg/httpclient
+replace github.com/linming7277/AdsPilot/pkg/httpclient => ../../pkg/httpclient
 
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/logger => ../../pkg/logger
+replace github.com/linming7277/AdsPilot/pkg/logger => ../../pkg/logger
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/errorreporting => ../../pkg/errorreporting
+replace github.com/linming7277/AdsPilot/pkg/errorreporting => ../../pkg/errorreporting
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/supabaseauth => ../../pkg/supabaseauth
+replace github.com/linming7277/AdsPilot/pkg/supabaseauth => ../../pkg/supabaseauth
 
-replace github.com/ScientificInternet/Google-Monetize/services/recommendations/internal/oapi => ./internal/oapi
+replace github.com/linming7277/AdsPilot/services/recommendations/internal/oapi => ./internal/oapi
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/serviceclient => ../../pkg/serviceclient
+replace github.com/linming7277/AdsPilot/pkg/serviceclient => ../../pkg/serviceclient
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/database => ../../pkg/database
+replace github.com/linming7277/AdsPilot/pkg/database => ../../pkg/database
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/apierrors => ../../pkg/apierrors
+replace github.com/linming7277/AdsPilot/pkg/apierrors => ../../pkg/apierrors
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/circuitbreaker => ../../pkg/circuitbreaker
+replace github.com/linming7277/AdsPilot/pkg/circuitbreaker => ../../pkg/circuitbreaker
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/config => ../../pkg/config
+replace github.com/linming7277/AdsPilot/pkg/config => ../../pkg/config
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/dbadmin => ../../pkg/dbadmin
+replace github.com/linming7277/AdsPilot/pkg/dbadmin => ../../pkg/dbadmin
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/dburl => ../../pkg/dburl
+replace github.com/linming7277/AdsPilot/pkg/dburl => ../../pkg/dburl
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/eventstore => ../../pkg/eventstore
+replace github.com/linming7277/AdsPilot/pkg/eventstore => ../../pkg/eventstore
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/metrics => ../../pkg/metrics
+replace github.com/linming7277/AdsPilot/pkg/metrics => ../../pkg/metrics
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/noop => ../../pkg/noop
+replace github.com/linming7277/AdsPilot/pkg/noop => ../../pkg/noop
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/pagination => ../../pkg/pagination
+replace github.com/linming7277/AdsPilot/pkg/pagination => ../../pkg/pagination
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/ratelimitredis => ../../pkg/ratelimitredis
+replace github.com/linming7277/AdsPilot/pkg/ratelimitredis => ../../pkg/ratelimitredis
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/redislock => ../../pkg/redislock
+replace github.com/linming7277/AdsPilot/pkg/redislock => ../../pkg/redislock
 
-replace github.com/ScientificInternet/Google-Monetize/pkg/testutil => ../../pkg/testutil
+replace github.com/linming7277/AdsPilot/pkg/testutil => ../../pkg/testutil

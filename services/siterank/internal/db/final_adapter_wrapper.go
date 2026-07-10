@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/database"
+	"github.com/linming7277/AdsPilot/pkg/database"
 )
 
 // FinalAdapterWrapper 包装FinalAdapter以提供sql.DB兼容接口

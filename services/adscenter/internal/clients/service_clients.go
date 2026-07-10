@@ -5,7 +5,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/serviceclient"
+	"github.com/linming7277/AdsPilot/pkg/serviceclient"
 	"github.com/sony/gobreaker"
 )
 

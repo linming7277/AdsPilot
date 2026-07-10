@@ -4,8 +4,8 @@ import (
 	"database/sql"
 	"encoding/json"
 	"fmt"
-	apperr "github.com/ScientificInternet/Google-Monetize/pkg/errors"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
+	apperr "github.com/linming7277/AdsPilot/pkg/errors"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
 	"net/http"
 	"strings"
 )

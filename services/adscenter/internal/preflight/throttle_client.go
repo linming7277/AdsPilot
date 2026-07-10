@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"time"
 
-	rl "github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/ratelimit"
+	rl "github.com/linming7277/AdsPilot/services/adscenter/internal/ratelimit"
 )
 
 // throttledClient wraps a LiveClient with rate limiting and retry/backoff.

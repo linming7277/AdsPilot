@@ -7,9 +7,9 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ScientificInternet/Google-Monetize/pkg/apierrors"
-	"github.com/ScientificInternet/Google-Monetize/pkg/middleware"
-	api "github.com/ScientificInternet/Google-Monetize/services/adscenter/internal/oapi"
+	"github.com/linming7277/AdsPilot/pkg/apierrors"
+	"github.com/linming7277/AdsPilot/pkg/middleware"
+	api "github.com/linming7277/AdsPilot/services/adscenter/internal/oapi"
 )
 
 // This file contains extended OpenAPI implementations for complex methods

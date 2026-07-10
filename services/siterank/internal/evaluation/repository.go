@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/brandextract"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/brandextract"
 )
 
 // Helper types

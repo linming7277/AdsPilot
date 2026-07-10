@@ -121,8 +121,8 @@ package main
 import (
     "context"
     "log"
-    "github.com/ScientificInternet/Google-Monetize/pkg/database"
-    "github.com/ScientificInternet/Google-Monetize/services/console/internal/handlers"
+    "github.com/linming7277/AdsPilot/pkg/database"
+    "github.com/linming7277/AdsPilot/services/console/internal/handlers"
 )
 
 func main() {
@@ -156,7 +156,7 @@ package handlers
 import (
     "context"
     "database/sql"
-    "github.com/ScientificInternet/Google-Monetize/pkg/database"
+    "github.com/linming7277/AdsPilot/pkg/database"
 )
 
 type Handler struct {

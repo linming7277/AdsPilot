@@ -1,4 +1,4 @@
-// github.com/ScientificInternet/Google-Monetize/services/siterank/internal/events/handler.go
+// github.com/linming7277/AdsPilot/services/siterank/internal/events/handler.go
 package events
 
 import (
@@ -14,7 +14,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/ScientificInternet/Google-Monetize/services/siterank/internal/metrics"
+	"github.com/linming7277/AdsPilot/services/siterank/internal/metrics"
 	"github.com/google/uuid"
 )
 
